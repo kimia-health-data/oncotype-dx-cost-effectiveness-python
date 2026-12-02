@@ -156,3 +156,21 @@ Developed as part of the Python Foundation program at ReDI School of Digital Int
 Under development — December 2026.
 
 **Research Areas:** Health Economics | Health Technology Assessment (HTA) | Health Economics and Outcomes Research (HEOR) | Cost-Effectiveness Analysis | Healthcare Data Analytics
+
+## Economic Outcome Visualizations
+
+### Cost-Effectiveness Plane
+
+![Cost-Effectiveness Plane](figures/ce_plane.png)
+
+Oncotype DX demonstrates lower costs and higher QALYs compared with standard care in this synthetic dataset.
+
+### Mean Healthcare Cost Comparison
+
+![Mean Healthcare Cost Comparison](figures/mean_cost_comparison.png)
+
+The results illustrate potential cost savings in this educational scenario.
+
+### Data Privacy Statement
+
+All patient-level data used in this project are synthetic and were created for educational purposes. No real patient records are included.
